@@ -1,0 +1,8 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <ui:VisualElement style="flex-grow: 1;">
+        <ui:VisualElement style="flex-grow: 1; background-color: rgb(174, 174, 174); width: 720px; height: auto; position: relative; top: auto; left: auto; justify-content: center; align-self: center; align-items: center; align-content: center; max-height: none; padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0; margin-top: 100px; margin-right: 100px; margin-bottom: 100px; margin-left: 100px; border-top-left-radius: 20px; border-top-right-radius: 20px; border-bottom-right-radius: 20px; border-bottom-left-radius: 20px; border-top-width: 2px; border-right-width: 2px; border-bottom-width: 2px; border-left-width: 2px; border-left-color: rgb(0, 0, 0); border-right-color: rgb(0, 0, 0); border-top-color: rgb(0, 0, 0); border-bottom-color: rgb(0, 0, 0);">
+            <ui:Label text="W, A, S, D     &#x9;&#x9;-&gt;  Player Movement&#10;&#10;E -&gt; Interact&#10;&#10;Mouse movement&#x9;-&gt;  Camera Control&#10;" name="Label" style="height: 303px; width: 532px; font-size: 24px; -unity-font-style: bold;"/>
+            <ui:Button text="Return" name="Return" style="height: 45px; width: 128px; position: relative; top: auto; left: auto; font-size: 20px; border-top-left-radius: 5px; border-top-right-radius: 5px; border-bottom-left-radius: 5px; border-bottom-right-radius: 5px; border-left-color: rgb(3, 3, 3); border-right-color: rgb(3, 3, 3); border-top-color: rgb(3, 3, 3); border-bottom-color: rgb(3, 3, 3);"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

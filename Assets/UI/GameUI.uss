@@ -1,0 +1,14 @@
+:root {
+}
+
+.panel {
+    justify-content: space-around;
+    align-items: stretch;
+    align-self: auto;
+    align-content: auto;
+    flex-direction: row;
+}
+
+.text {
+    font-size: 30px;
+}

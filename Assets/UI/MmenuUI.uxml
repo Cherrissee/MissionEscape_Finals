@@ -1,0 +1,12 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/MmenuUI.uss?fileID=7433441132597879392&amp;guid=b97f2976b1acd3741b5c2758d4e48243&amp;type=3#MmenuUI"/>
+    <ui:VisualElement name="Panel" class="panel" style="flex-grow: 1;">
+        <ui:VisualElement name="Container" class="menu" style="flex-grow: 1;">
+            <ui:Label text="MissionEscape" name="Title" style="font-size: 36px; -unity-font-style: bold-and-italic; margin-bottom: 14px;"/>
+            <ui:Label text="Escape the room under 30 seconds and aim &#10;for a perfect score!!" name="Description" style="margin-bottom: 20px; font-size: 16px; -unity-font-style: normal; -unity-text-align: upper-center; text-overflow: ellipsis;"/>
+            <ui:Button text="Play" name="Play" class="button"/>
+            <ui:Button text="Help" name="HelpPlay" class="button"/>
+            <ui:Button text="Quit" name="Quit" class="button"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

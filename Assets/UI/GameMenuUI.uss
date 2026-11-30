@@ -1,0 +1,53 @@
+.panel {
+    background-color: rgba(36, 61, 58, 0.592);
+    justify-content: center;
+    align-items: center;
+}
+
+.menu {
+    background-color: rgba(17, 30, 23, 0.902);
+    width: 200px;
+    height: auto;
+    max-height: 300px;
+    align-items: center;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    border-bottom-left-radius: 20px;
+    justify-content: center;
+    border-left-color: rgb(22, 56, 101);
+    border-right-color: rgb(22, 56, 101);
+    border-top-color: rgb(22, 56, 101);
+    border-bottom-color: rgb(22, 56, 101);
+    border-top-width: 10px;
+    border-right-width: 10px;
+    border-bottom-width: 10px;
+    border-left-width: 10px;
+}
+
+.button {
+    align-items: center;
+    justify-content: flex-start;
+    background-color: rgb(26, 186, 169);
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
+    border-bottom-right-radius: 6px;
+    border-bottom-left-radius: 6px;
+    border-top-width: 4px;
+    border-right-width: 4px;
+    border-bottom-width: 4px;
+    border-left-width: 4px;
+    border-left-color: rgb(1, 66, 58);
+    border-right-color: rgb(1, 66, 58);
+    border-top-color: rgb(1, 66, 58);
+    border-bottom-color: rgb(1, 66, 58);
+    color: rgb(1, 66, 58);
+    -unity-text-align: upper-center;
+    width: 80px;
+    font-size: 16px;
+    -unity-font-style: bold;
+}
+
+.button:hover {
+    background-color: rgb(195, 153, 51);
+}

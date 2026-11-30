@@ -1,0 +1,14 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/GameUI.uss?fileID=7433441132597879392&amp;guid=081faf49eda36af4990e8bc203c69a23&amp;type=3#GameUI"/>
+    <ui:VisualElement name="Panel" class="panel" style="flex-grow: 1;">
+        <ui:VisualElement name="Stat" enabled="true" style="flex-grow: 1;">
+            <ui:Label text="HP: " name="HP" class="text" style="align-self: flex-start;"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="Timer" enabled="true" style="flex-grow: 1;">
+            <ui:Label text="Label" name="Time" class="text" style="align-self: center; justify-content: center;"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="GameStat" enabled="true" style="flex-grow: 1;">
+            <ui:Label text="Label" name="Terminal" class="text" style="align-items: stretch; align-self: flex-end;"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

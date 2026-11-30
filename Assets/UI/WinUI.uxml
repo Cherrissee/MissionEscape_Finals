@@ -1,0 +1,15 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/WinUI.uss?fileID=7433441132597879392&amp;guid=e182e3d7a3942754887e63f79357be83&amp;type=3#WinUI"/>
+    <ui:VisualElement name="Panel" class="panel" style="flex-grow: 1;">
+        <ui:VisualElement name="Summary" class="summary" style="flex-grow: 1;">
+            <ui:Label text="Mission Complete!" name="Label" style="font-size: 20px; -unity-font-style: bold;"/>
+            <ui:Label text="lorem ipsum" name="Score"/>
+            <ui:Label text="lorem ipsum" name="CompletionTime"/>
+            <ui:Label text="lorem ipsum" name="Terminal"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="Container" class="menu" style="flex-grow: 1;">
+            <ui:Button text="Retry" name="Retry" class="button retry_btn"/>
+            <ui:Button text="Menu" name="Menu" class="button menu_btn"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
